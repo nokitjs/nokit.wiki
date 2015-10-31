@@ -28,13 +28,13 @@ models 为模型目录，nokit 对模型没有统一的要求和控制，应用�
 MVC 的控制器示例
 ```javascript
 //定义控制器类型
-var Home = module.exports = function() {};
+var HomeController = module.exports = function() {};
 
 /*
 默认 action ，
 通常用户直接请求某一 url 会被路由到指定 controller 的默认 action
 */
-Home.prototype.index = function() {
+HomeController.prototype.index = function() {
     var self = this;
     
     /*
