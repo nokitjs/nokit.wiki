@@ -69,7 +69,7 @@ NSP 页面处理器 (*.nsp.js) 基本介绍
 var Index = module.exports = function() {};
 
 //初始化方法，每次回发都将触发 init 方法
-Index.prototype.init = function() {
+IndexPresenter.prototype.init = function() {
     var self = this;
     /*
     self.server //当前 server 实例
@@ -89,7 +89,7 @@ Index.prototype.init = function() {
 };
 
 //默认方法，首次打开页面，会触发 load 方法
-Index.prototype.load = function() {
+IndexPresenter.prototype.load = function() {
     var self = this;
     //由于 nokit 为异步处理，调用 self.render() 方法向浏览器呈现页面.
     //不要在 init 方法调用 self.render() 
@@ -97,7 +97,7 @@ Index.prototype.load = function() {
 };
 
 //事件方法，可以绑定到页面中的 html 控件
-Index.prototype.add = function() {
+IndexPresenter.prototype.add = function() {
     var self = this;
     var val = parseInt(self.numBox.val());
     self.numBox.val(++val);
