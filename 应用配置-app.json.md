@@ -1,5 +1,5 @@
 每一个 Nokit 应用,通常都需要一个 “应用程序配置文件”，名为 web.json ，使用[命令行工具](命令行工具) ```nokit create``` 创建一个 "应用" 时，生成的项目模板会包含 web.json，如下是 web.json 示例，
-```
+```javascript
 {
     //允许的 host ，如 abc.com
     "hosts": [], 
