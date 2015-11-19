@@ -1,7 +1,7 @@
 ## 入门
 1. [安装和更新](安装和更新)
-2. [创建并运行一个应用](创建并运行一个应用)
-3. [命令行工具详细说明](命令行工具详细说明)
+2. [创建和运行应用](创建和运行应用)
+3. [命令行工具](命令行工具)
 
 ## 进阶
 1. [MVC](MVC)
@@ -10,9 +10,6 @@
 4. [NSP](NSP)
 5. [应用配置 app.json](应用配置 app.json)
 6. [Session](Session)
-
-
-## 高阶
-1. [Global](Global)
-2. [Filter](Filter)
-3. [Handler](Handler)
+7. [Filter](Filter)
+8. [Global](Global)
+9. [Handler](Handler)
