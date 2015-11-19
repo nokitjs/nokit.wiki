@@ -1,3 +1,4 @@
+Global 和 [Filter](Filter) 很像，但一个应用只能有一个 Global 或没有 Gloabl，也可以认为 Gloabl 是一个特殊的 [Filter](Filter)，它比 Filter 多了两个事件 ```onStart```、```onStop```
 ```javascript
 /**
  * 全局应用程序类
