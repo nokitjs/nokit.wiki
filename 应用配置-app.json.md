@@ -5,7 +5,7 @@
 除了默认的 app.json 配置之外，还可以指一定个 “针对特定环境的配置”，名称为 app.xxx.json，xxx 可以通过 "NODE_ENV" 环境变量指定，如果使用了 [命令行工具](命令行工具) 也可以通过 -env=xxx 选项指定。
 app.xxx.json 中不必添加全部配置，app.json 作为默认配置，在 app.xxx.json 中 “覆盖” 需要的 “配置节” 即可。
 
-如下是 app.json 示例，
+### app.json 示例，
 ```javascript
 {
     //允许的 host ，如 abc.com
