@@ -5,7 +5,7 @@
 
 ## 进阶
 1. [MVC](MVC)
-2. [RESTFul](RESTFul)
+2. [RESTful](RESTful)
 3. [NSH](NSH)
 4. [NSP](NSP)
 5. [应用配置 app.json](应用配置 app.json)
