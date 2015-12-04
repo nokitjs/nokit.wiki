@@ -40,6 +40,7 @@ Handler.prototype.handle = function (context) {
 ```
 
 handler 仅用于扩展 nokit 支持的处理类型，对于一般应用的开发，几乎不会去编写一个 handler , 几乎所以类似的需求都可以用 filter 实现，Handler 与 filter 不同：
+
 1. Handler 在经过所有符合的 filter 后，才会将请求交由 handler 处理。
 2. 一个请求会经过 0 或 n 个 filter，但一个请求最终一定会被 1 个 handler 处理（可能会有 n 个 handler 检查是否要进行处理）。
 3. filter 可以截获生命周期中的多个事件，而 handler 没有。
