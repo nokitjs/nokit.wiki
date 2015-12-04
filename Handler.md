@@ -1,1 +1,1 @@
-Editing
+Handler 在 nokit 的概念里，是指针对某一特时类型的请求的 “处理器”，比如 mvc、nsp、rest 都有一个对应的 handler 支持。
