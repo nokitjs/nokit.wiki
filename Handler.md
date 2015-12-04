@@ -44,4 +44,10 @@ handler 仅用于扩展 nokit 支持的处理类型，对于一般应用的开�
 1. handler 在经过所有符合的 filter 后，才会将请求交由 handler 处理。  
 2. 一个请求会经过 0 或 n 个 filter，但一个请求最终一定会被 1 个 handler 处理（可能会有 n 个 handler 检查是否要进行处理）。  
 3. filter 可以截获生命周期中的多个事件，而 handler 没有。  
-4. filter 可以通过 parallel 属性指定为 “并行” 的，所有 “并行 filter” 会同时触发，而 handler 没有。  
+4. filter 可以通过 parallel 属性指定为 “并行” 的，所有 “并行 filter” 会同时触发，而 handler 没有。 
+
+##### 其它一些 handler:
+
+1. [https://github.com/nokitjs/nokit-handler-less](https://github.com/nokitjs/nokit-handler-less)
+2. [https://github.com/nokitjs/nokit-handler-markdown](https://github.com/nokitjs/nokit-handler-markdown)
+ 
