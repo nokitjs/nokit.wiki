@@ -6,6 +6,7 @@
 ## 进阶
 - [MVC](MVC)
 - [RESTful](RESTful)
+- [路由配置](路由配置)
 - [NSH](NSH)
 - [NSP](NSP)
 - [应用配置 app.json](应用配置 app.json)
