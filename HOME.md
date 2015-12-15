@@ -9,7 +9,7 @@
 - [路由配置](路由配置)
 - [NSH](NSH)
 - [NSP](NSP)
-- [应用配置 app.json](应用配置 app.json)
+- [应用配置](应用配置)
 - [HTTPS](HTTPS)
 - [Session](Session)
 - [Filter](Filter)
