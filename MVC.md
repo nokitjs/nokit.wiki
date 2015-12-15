@@ -81,13 +81,10 @@ MVC 的 web.json 配置
         pattern 格式示例 "/user/{userId}" 其中 userId 是占位符变量，
         可以在 controller 中通过 context.routeData['userId'] 获取。
         */
-        "routes": [{
-            "pattern": "/home",
-            "target": "./home.js"
-        },{
-            "pattern": "/",
-            "target": "./home.js"
-        }]
+        "routes": {
+            "/home": "./home.js"
+            "/": "./home.js"
+        }
     }
 }
 ```
