@@ -67,10 +67,9 @@ REST 的 web.json 配置
         pattern 格式示例 "/user/{userId}" 其中 userId 是占位符变量，
         REST 的路由配置没有 action 配置项。
         */
-        "routes": [{
-            "pattern": "/api/user/{userId}",
-            "target": "./user.js"
-        }]
+        "routes": {
+            "/api/user/{userId}": "./user"
+        }
     }
 }
 ```
