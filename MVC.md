@@ -82,8 +82,8 @@ MVC 的 web.json 配置
         可以在 controller 中通过 context.routeData['userId'] 获取。
         */
         "routes": {
-            "/home": "./home.js"
-            "/": "./home.js"
+            "/home": "./home"
+            "/": "./home"
         }
     }
 }
