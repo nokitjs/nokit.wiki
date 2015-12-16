@@ -12,6 +12,7 @@
 - [应用配置](应用配置)
 - [HTTPS](HTTPS)
 - [Session](Session)
+- [多语言](多语言)
 - [Filter](Filter)
 - [Global](Global)
 - [Handler](Handler)
