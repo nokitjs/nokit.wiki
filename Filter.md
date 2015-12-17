@@ -25,7 +25,7 @@ DemoFilter.prototype.onRequestEnd = function (context, next) {
 };
 ```
 
-在应用中注册 Filter，一般在 [应用配置 app.json](应用配置 app.json) 中:
+在应用中注册 Filter，一般在 [应用配置](应用配置) 中:
 ```js
 {
     "filters":{
