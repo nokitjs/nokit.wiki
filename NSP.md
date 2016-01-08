@@ -119,7 +119,7 @@ IndexPresenter.prototype.add = function() {
 <input type="text" value="hello" nsp-id='test' />
 ```
 ```javascript
-Index.prototype.add = function() {
+IndexPresenter.prototype.add = function() {
     var self = this;
     //服务端提供类 jQuery 的元素操作 API (兼容部分常用 jQUery API)
     self.test.val('你好'); 
