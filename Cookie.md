@@ -8,3 +8,8 @@ context.response.cookie.set(name,value,options);
 var cookieValue = context.request.cookie.get(name);
 console.log(cookieValue);
 ```
+
+移除一个 cookie
+```js
+context.response.remove(name);
+```
