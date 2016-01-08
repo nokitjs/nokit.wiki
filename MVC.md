@@ -42,7 +42,7 @@ HomeController.prototype.index = function() {
     self.context.routeData["name"] 可以获取路由数据
     self.context.request.queryData['name'] 可以获取 queryString 对应数据
     self.context.request.formData['name'] 可以获取 post 数据
-    self.context.data("name") 可以获取客户端传过来的 queryString 或 formData
+    self.context.params("name") 可以获取客户端传过来的 queryString 或 formData
     self.context.request.cookie 获取来自客户的 cookie
     self.context.respone.cookie 向客户端发送 cookie
     se轩.context.session 访问 session 数据
