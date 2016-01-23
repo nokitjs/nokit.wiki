@@ -66,7 +66,7 @@ NSP 页面 (*.nsp) 基本介绍
 NSP 页面处理器 (*.nsp.js) 基本介绍
 ```javascript
 //定义页面处理器类型
-var Index = module.exports = function() {};
+var IndexPresenter = module.exports = function() {};
 
 //初始化方法，每次回发都将触发 init 方法
 IndexPresenter.prototype.init = function() {
