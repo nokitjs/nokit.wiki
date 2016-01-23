@@ -1,0 +1,27 @@
+Nokit 与 express 完全不同，所以 express 中件间并不能直接在 nokit 中应用，但是可以通 [nokit-plugin-express](https://github.com/nokitjs/nokit-plugin-express) 过方便的使用 express 中间件:
+
+### 安装 nokit-plugin-express
+```
+npm install nokit-plugin-express -save
+```
+
+### 配置 config.json
+```js
+{
+    ...
+    "plugins":{
+        "express":"nokit-plugin-express"
+    }
+    ...
+}
+```
+
+### 通过 server.use 使用 express 中件间
+```
+...
+onStart(server,done){
+    server.use("/xxx",middleware());
+    done();
+}
+...
+```
