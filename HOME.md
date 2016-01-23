@@ -11,14 +11,14 @@
 - [MVC](MVC)
 - [路由配置](路由配置)
 - [NSP](NSP)
+- [多语言](多语言)
+- [Filter](Filter)
+- [Global](Global)
 
 ### 提高
 - [RESTful](RESTful)
 - [NSH](NSH)
 - [HTTPS](HTTPS)
-- [多语言](多语言)
-- [Filter](Filter)
-- [Global](Global)
 - [Handler](Handler)
 
 ### 常见问题
