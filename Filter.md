@@ -47,3 +47,11 @@ module.exports = AccessFilter;
 }
 ```
 
+也可指定 filter 的 vbers 
+```js
+{
+    "filters":{
+        "get ^/":"./filters/demo-filter.js"
+    }
+}
+```
