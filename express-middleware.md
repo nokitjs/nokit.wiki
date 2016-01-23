@@ -25,3 +25,18 @@ onStart(server,done){
 }
 ...
 ```
+
+##### 作为一个 “中件间” 在 express 中使用
+同时，也可以将 nokit 作为一个 “中件间” 在 express 中使用
+```js
+var nokit = require("nokitjs");
+var express = require("express");
+
+var server = new nokit.Server({
+    root: __dirname
+});
+
+var app = express();
+app.use(server.middleware());
+...
+```
