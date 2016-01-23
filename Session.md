@@ -20,11 +20,11 @@ context.session.remove("key",function(){
 });
 ```
 
-nokit 默认内置了基于 process memory 的 SessionStore，但通过在 cluster 或多台服务器部署时，我们需要共享的 session，可以使用基于 redis 的 SessionStore
+Nokit 默认内置了基于 Process Memory 的 SessionStore，但通过在 cluster 或多台服务器部署时，我们需要共享的 session，可以使用基于 redis 的 SessionStore
 
 安装:
 ```
-npm install nokit-session-redis [-save]
+npm install nokit-session-redis -save
 ```
 
 使用(配置 app.json):
