@@ -34,13 +34,13 @@ User.prototype.post = function() {
     */
     
     var routeData = self.context.routeData;
-    self.out("routeData:" + routeData["userId"]);
+    self.send("routeData:" + routeData["userId"]);
 };
 
 //针对 User 的 get HttpMethod 处理方法
 User.prototype.get = function() {
     var self = this;
-    self.out("routeData:" + routeData["userId"]);
+    self.send("routeData:" + routeData["userId"]);
 };
 
 /*
@@ -63,7 +63,7 @@ REST 的 web.json 配置
     "restful": {
         "path": "./restful", //指定资源控制器的存放目录
         /*
-        每一个路由至少需要指定 pattern(URL匹配模式) 和 target(目标contrller)
+        每一个路由至少需要指定 pattern(URL匹配模式) 和 target(目标 contrller)
         pattern 格式示例 "/user/{userId}" 其中 userId 是占位符变量，
         REST 的路由配置没有 action 配置项。
         */
