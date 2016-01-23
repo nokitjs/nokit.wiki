@@ -37,6 +37,7 @@ var server = new nokit.Server({
 });
 
 var app = express();
+//请总是将 nokit 作为最后一个中件间
 app.use(server.middleware());
 ...
 ```
