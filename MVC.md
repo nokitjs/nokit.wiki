@@ -19,6 +19,7 @@ Nokit MVC 是一种设计简约、符合 MVC 模式 Web 应用开发模式。
      home.html
      master.html
 ```
+
 views 目录存放的是视图，视图和 NSP 的页面相似，支持 include 和 master，语法也完全相同，
 不同的是在 mvc 的视图中 this 指向的是模型，视图具有单一的责职 ，就是呈现模型中的数据。
 controllers 是控制器目录，单个文件为一个控制器，用来响应接受来自用户的请求，并传递给模型，
@@ -49,7 +50,7 @@ HomeController.prototype.index = function() {
     */
     
     //通过 self.render 方法呈现指定的视图，并进行模型绑定
-    self.render("home.html", {
+    self.render("home", {
         "name": "Nokit MVC"
     });
 };
