@@ -41,3 +41,5 @@ var app = express();
 app.use(server.middleware());
 ...
 ```
+需要注意的时
+> 将 nokit 作为 “中间件” 使用时，Global.onStart 和 Global.onStop 将不会被触发
