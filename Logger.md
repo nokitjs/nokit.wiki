@@ -1,15 +1,15 @@
 Nokit 内置的基于文件的日志模块，日志会以 ```yyyy-MM-dd.log``` 格式的文件名存储于 ./logs 文件夹内，默认情况下，每一个请求都将被录到日志中，在发现异常时也将错误信息记录到日志。
 
 实现新的 LogWriter ，通过 config.json 可以替换默认的文件 LogWriter，如下：
-```json
+```js
 {
    ...
    "log": {
         "enabled": true,
         "provider": "$./providers/log-writer-file",
         "path": "./logs"
-    },
-    ...
+   },
+   ...
 }
 ```
 
