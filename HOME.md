@@ -16,6 +16,7 @@
 - [Global](Global)
 - [RESTful](RESTful)
 - [NSH](NSH)
+- [Logger](Logger)
 
 ### 提高
 - [HTTPS](HTTPS)
