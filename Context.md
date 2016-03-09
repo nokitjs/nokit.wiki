@@ -9,26 +9,28 @@ context.response
 context.res
 
 //query
+context.query
 context.req.query
-context.req.queryData
 
 //form
+context.form
 context.req.form
-context.req.formData
 context.req.body
 
+
 //files
+context.files
 context.req.files
 
 //route
 context.route
 
-//route data
-context.routeData
+//route params
+context.params
 context.route.data
 
-//params (query>form>route)
-context.params; //params is function
+//params (params>query>form)
+context.param; //params is function
 
 //stream
 context.stream
